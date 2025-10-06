@@ -1,0 +1,66 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+.navbar {
+  width: 80%;
+  margin: 30px auto;
+  padding: 18px 0;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #1a0033 0%, #2d0066 100%);
+  color: #fff;
+  box-shadow: 0 0 24px 4px #00fff7, 0 2px 8px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Press Start 2P', cursive, monospace;
+  font-size: 1rem;
+  position: relative;
+  overflow: hidden;
+
+  /* Star background effect */
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: url('https://www.transparenttextures.com/patterns/stardust.png');
+    opacity: 0.2;
+    z-index: 0;
+  }
+
+  ul {
+    display: flex;
+    list-style-type: none;
+    gap: 32px;
+    justify-content: right;
+    width: 100%;
+    padding: 0 32px;
+    z-index: 1;
+
+    li {
+      color: #00fff7;
+      font-family: inherit;
+      font-weight: bold;
+      padding: 10px 24px;
+      border-radius: 12px;
+      text-shadow: 0 0 8px #00fff7, 0 0 2px #fff;
+      border: 2px solid #ff00cc;
+      background: rgba(34, 0, 51, 0.7);
+      box-shadow: 0 0 12px #ff00cc inset;
+      transition: all 0.3s;
+
+      &:hover {
+        cursor: pointer;
+        background: linear-gradient(90deg, #ff00cc 0%, #00fff7 100%);
+        color: #fff;
+        box-shadow: 0 0 24px #00fff7, 0 0 8px #ff00cc;
+        border-color: #fff;
+        text-shadow: 0 0 12px #fff, 0 0 4px #00fff7;
+      }
+    }
+  }
+}
+
+
+
+
